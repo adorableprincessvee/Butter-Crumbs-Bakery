@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Butter & Crumbs Bakery — Premium Lagos Bakery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Butter & Crumbs<span style="color: var(--secondary-color);">.</span></a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link ">Home</a>
+                <a href="menu.html" class="nav-link ">Menu</a>
+                <a href="about.html" class="nav-link ">About</a>
+                <a href="contact.html" class="nav-link ">Contact</a>
+                <a href="cart.html" class="nav-cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div class="drawer-close" id="drawerClose"><i class="fa-solid fa-xmark"></i></div>
+        <div class="drawer-links">
+            <a href="index.html" class="drawer-link ">Home</a>
+            <a href="menu.html" class="drawer-link ">Menu</a>
+            <a href="about.html" class="drawer-link ">About</a>
+            <a href="contact.html" class="drawer-link ">Contact</a>
+            <a href="cart.html" class="drawer-link active">Cart (<span id="cartDrawerCount">0</span>)</a>
+        </div>
+    </div>
+
+    <section class="page-section">
+        <div class="container" id="cartContainer"></div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3 class="footer-logo">Butter & Crumbs<span style="color: var(--secondary-color);">.</span></h3>
+                <p class="footer-desc">Crafting premium Nigerian-inspired pastries and custom confections daily in the heart of Lagos.</p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>The Bakery</h4>
+                <p class="footer-info">Block 12, Admiralty Way,<br>Lekki Phase 1, Lagos</p>
+                <p class="footer-info">Mon - Sat: 7:00 AM - 8:00 PM<br>Sunday: 11:00 AM - 6:00 PM</p>
+            </div>
+            <div class="footer-col">
+                <h4>Join Our Newsletter</h4>
+                <p class="footer-info">Subscribe for early menu arrivals and weekend specials.</p>
+                <div class="newsletter-box">
+                    <input type="email" placeholder="Email address" class="newsletter-input">
+                    <button class="btn btn-secondary">Join</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Butter & Crumbs Bakery. Crafted beautifully.</p>
+        </div>
+    </footer>
+
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

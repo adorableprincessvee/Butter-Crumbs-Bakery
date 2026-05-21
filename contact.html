@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Butter & Crumbs Bakery — Premium Lagos Bakery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Butter & Crumbs<span style="color: var(--secondary-color);">.</span></a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link ">Home</a>
+                <a href="menu.html" class="nav-link ">Menu</a>
+                <a href="about.html" class="nav-link ">About</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+                <a href="cart.html" class="nav-cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div class="drawer-close" id="drawerClose"><i class="fa-solid fa-xmark"></i></div>
+        <div class="drawer-links">
+            <a href="index.html" class="drawer-link ">Home</a>
+            <a href="menu.html" class="drawer-link ">Menu</a>
+            <a href="about.html" class="drawer-link ">About</a>
+            <a href="contact.html" class="drawer-link active">Contact</a>
+            <a href="cart.html" class="drawer-link ">Cart (<span id="cartDrawerCount">0</span>)</a>
+        </div>
+    </div>
+
+    <section class="page-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info-panel">
+                    <h2>Visit Us</h2>
+                    <div class="contact-meta-item">
+                        <i class="fa-solid fa-location-dot contact-icon"></i>
+                        <div>
+                            <h3>Butter & Crumbs<span style="color: var(--secondary-color);">.</span></h3>
+                            <p>Block 12, Admiralty Way, Lekki Phase 1, Lagos, Nigeria</p>
+                        </div>
+                    </div>
+                    <div class="contact-meta-item">
+                        <i class="fa-solid fa-phone contact-icon"></i>
+                        <div>
+                            <h3>Direct Ordering Lines</h3>
+                            <p>+234 (0) 800 000 0000<br>+234 (0) 900 000 0000</p>
+                        </div>
+                    </div>
+                    <div class="contact-meta-item">
+                        <i class="fa-solid fa-clock contact-icon"></i>
+                        <div>
+                            <h3>Operating Hours</h3>
+                            <p>Mon - Sat: 7:00 AM - 8:00 PM<br>Sunday: 11:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-panel">
+                    <div class="card form-card">
+                        <h3>Send an Inquiry</h3>
+                        <form id="contactForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Full Name</label>
+                                    <input type="text" required class="form-control">
+                                </div>
+                                <div class="form-group">
+                                    <label>Phone Number</label>
+                                    <input type="text" required class="form-control">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Email Address</label>
+                                <input type="email" required class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label>Your Message</label>
+                                <textarea rows="4" required class="form-control"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="padding: 14px 32px;">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3 class="footer-logo">Butter & Crumbs<span style="color: var(--secondary-color);">.</span></h3>
+                <p class="footer-desc">Crafting premium Nigerian-inspired pastries and custom confections daily in the heart of Lagos.</p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>The Bakery</h4>
+                <p class="footer-info">Block 12, Admiralty Way,<br>Lekki Phase 1, Lagos</p>
+                <p class="footer-info">Mon - Sat: 7:00 AM - 8:00 PM<br>Sunday: 11:00 AM - 6:00 PM</p>
+            </div>
+            <div class="footer-col">
+                <h4>Join Our Newsletter</h4>
+                <p class="footer-info">Subscribe for early menu arrivals and weekend specials.</p>
+                <div class="newsletter-box">
+                    <input type="email" placeholder="Email address" class="newsletter-input">
+                    <button class="btn btn-secondary">Join</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Butter & Crumbs Bakery. Crafted beautifully.</p>
+        </div>
+    </footer>
+
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

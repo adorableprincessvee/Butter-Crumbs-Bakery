@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Butter & Crumbs Bakery — Premium Lagos Bakery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">Butter & Crumbs<span style="color: var(--secondary-color);">.</span></a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="menu.html" class="nav-link ">Menu</a>
+                <a href="about.html" class="nav-link ">About</a>
+                <a href="contact.html" class="nav-link ">Contact</a>
+                <a href="cart.html" class="nav-cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </a>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div class="drawer-close" id="drawerClose"><i class="fa-solid fa-xmark"></i></div>
+        <div class="drawer-links">
+            <a href="index.html" class="drawer-link active">Home</a>
+            <a href="menu.html" class="drawer-link ">Menu</a>
+            <a href="about.html" class="drawer-link ">About</a>
+            <a href="contact.html" class="drawer-link ">Contact</a>
+            <a href="cart.html" class="drawer-link ">Cart (<span id="cartDrawerCount">0</span>)</a>
+        </div>
+    </div>
+
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h1 class="hero-title">Freshly Baked Happiness, <br><span class="accent-text">Every Single Day</span></h1>
+                <p class="hero-subtext">Indulge in artisanal crusts, soft iconic Agege loaves, perfectly flaked meat pies, and bespoke celebration cakes baked right here in Lekki, Lagos.</p>
+                <div class="hero-actions">
+                    <a href="menu.html" class="btn btn-primary">Order Now</a>
+                    <a href="menu.html" class="btn btn-outlined">View Menu <i class="fa-solid fa-arrow-right-long" style="margin-left: 8px;"></i></a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="image-border-accent"></div>
+                <img src="https://images.unsplash.com/photo-1568254183919-78a4f43a2877?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YmFrZXJ5JTIwc2hvcHxlbnwwfHwwfHx8MA%3D%3D" alt="Premium Baked Pastries" class="hero-img">
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose Butter & Crumbs?</h2>
+                <p>Elevating everyday bakes into highly indulgent culinary experiences using unparalleled curation.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-award"></i></div>
+                    <h3>Premium Ingredients</h3>
+                    <p>We source pure butter, premium local vanilla, and choice organic elements.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-circle-check"></i></div>
+                    <h3>Authentic Baking</h3>
+                    <p>Timeless local traditional methods meet modern elite pastry mastery.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                    <h3>Fresh Daily Deliveries</h3>
+                    <p>Right straight out of our hot artisanal ovens into your Lagos residence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Baked in Lagos, Shared with Love</h2>
+                <p>Follow our daily oven stories on Instagram <a href="#" class="accent-link">@ButterAndCrumbs</a></p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=400&q=80" alt="Bakery item"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=400&q=80" alt="Bakery item"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1483695028939-5bb13f8648b0?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8YmFrZXJ5JTIwaXRlbXN8ZW58MHx8MHx8fDA%3D" alt="Bakery item"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=400&q=80" alt="Bakery item"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3 class="footer-logo">Butter & Crumbs<span style="color: var(--secondary-color);">.</span></h3>
+                <p class="footer-desc">Crafting premium Nigerian-inspired pastries and custom confections daily in the heart of Lagos.</p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">Our Story</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>The Bakery</h4>
+                <p class="footer-info">Block 12, Admiralty Way,<br>Lekki Phase 1, Lagos</p>
+                <p class="footer-info">Mon - Sat: 7:00 AM - 8:00 PM<br>Sunday: 11:00 AM - 6:00 PM</p>
+            </div>
+            <div class="footer-col">
+                <h4>Join Our Newsletter</h4>
+                <p class="footer-info">Subscribe for early menu arrivals and weekend specials.</p>
+                <div class="newsletter-box">
+                    <input type="email" placeholder="Email address" class="newsletter-input">
+                    <button class="btn btn-secondary">Join</button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Butter & Crumbs Bakery. Crafted beautifully.</p>
+        </div>
+    </footer>
+
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
